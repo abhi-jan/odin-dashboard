@@ -9,6 +9,7 @@ body{
   grid-template-columns: 1fr 1fr;
   grid-template-rows: auto 1fr;
   height: 100vh;
+  background-color: rgba(218, 229, 239, 1);
 }
 
 .sidebar-image{
@@ -29,7 +30,13 @@ body{
   display: flex;
   flex-direction: row;
   gap: 40px;
-background-color: grey;
+  background-color: transparent;
+}
+.sidebar-item:hover {
+  background-color: #c7e9ef;
+}
+.sidebar-item:hover h3 {
+  color: black;
 }
 .sidebar-item > h3{
   margin: 5px;
@@ -38,6 +45,7 @@ background-color: grey;
 display: grid;
 width: 30vh;
 grid-row: span 2;
+background-color: #356ba8;
 box-shadow: 0 4px 12px rgb(0,0,0,0.5);
 }
 .sidebar-item:nth-child(7) {
@@ -172,9 +180,11 @@ header{
 
 
 #projects > p:first-child,
-#alerts > p:first-child {
+#alerts > p:first-child,
+#trending > p:first-child {
   margin: 0 0 16px 0; 
   font-weight: bold;
+  font-size: 20px;
 }
 
 #projects > p:first-child {
@@ -182,13 +192,23 @@ header{
 }
 
 .project-card {
-  width: 260px;
-  height: 180px;
+  width: 280px;
+  height: fit-content;
   border: 1px solid #555;
+  border-left: 20px solid #a78bfa;
+  border-radius: 8px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
   padding: 10px;
+  background-color: white;
+}
+.project-card :nth-child(3){
+  margin-left: 80px;
+
 }
 
+.project-icon{
+  padding-top: 10px;
+}
 #announcements {
   display: grid;
   grid-template-columns: 1fr;
@@ -212,13 +232,20 @@ header{
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
   padding: 10px;
   height: fit-content;
+  border-left: 20px solid #c4b5fd;
+  border-radius: 8px;
+  background-color: white;
 }
 
 #trendingcard{
   border: 1px solid #555;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
   padding: 10px;
+  border-left: 20px solid #ddd6fe;
+  border-radius: 8px;
+  background-color: white;
 }
+
 .trending-image{
   border-radius: 50px;
 }
